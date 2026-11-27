@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0f0c1c">
-  <meta name="description" content="Ultgram by Yooshastan Studios is an unofficial Telegram-compatible Android messenger. Beta 3.2 passed internal smoke tests with strict proxy, translation, themes and download tools. Public release pending.">
+  <meta name="description" content="Ultgram by Yooshastan Studios is an unofficial Telegram-compatible Android messenger. Public beta with strict proxy, translation, themes, link cleanup and evolving media-download tools.">
   <meta property="og:title" content="Ultgram — Yooshastan Studios">
-  <meta property="og:description" content="Your chats. Your aesthetic. Ultgram Beta 3.2 in internal testing.">
+  <meta property="og:description" content="Your chats. Your aesthetic. Ultgram public beta for Android.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yooshastan.com/ultgram/">
   <link rel="canonical" href="https://yooshastan.com/ultgram/">
@@ -76,11 +76,11 @@
   <main>
     <div class="hero">
       <div>
-        <div class="eyebrow">Yooshastan Studios / Android / Internal Beta 3.2</div>
+        <div class="eyebrow">Yooshastan Studios / Android / Public beta</div>
         <h1>Ult<em>gram.</em></h1>
         <p class="lead">Your chats. Your aesthetic. A customizable, unofficial Telegram-compatible messenger with real-world-tested strict proxy behavior, chat translation and media controls.</p>
         <div class="pill-row"><span>Unofficial Telegram client</span><span>Tested strict proxy</span><span>Chat translation</span><span>Google-free FOSS build</span></div>
-        <div class="hero-actions"><a class="btn primary" href="#features">Explore Ultgram ↗</a><a class="btn secondary" href="#download">Beta status ↓</a></div>
+        <div class="hero-actions"><a class="btn primary" href="#features">Explore Ultgram ↗</a><a class="btn secondary" href="#download">Get Ultgram ↓</a></div>
       </div>
       <div class="phone-stage" role="img" aria-label="Illustrative, non-functional Ultgram chat interface concept with pink and purple message bubbles">
         <div class="orb"></div><div class="orb two"></div>
@@ -102,10 +102,10 @@
     <section id="features" aria-labelledby="features-title">
       <div class="eyebrow">01 / Built around choice</div>
       <h2 id="features-title">One messenger.<br>More ways to make it yours.</h2>
-      <p class="intro">Ultgram brings selected ideas from popular alternative Telegram clients into one focused project. Beta 3.2 was installed and passed five device smoke tests; that does not yet make it a signed public release.</p>
+      <p class="intro">Ultgram brings selected ideas from popular alternative Telegram clients into one focused project. Development continues through the Beta 3.4 series, with real-device testing and ongoing fixes for media and customization features.</p>
       <div class="cards">
         <article class="card"><div class="no">01 / CUSTOMIZATION</div><h3>Appearance that feels personal</h3><p>Theme presets, chat tab customization and practical navigation controls tested on Android devices.</p></article>
-        <article class="card"><div class="no">02 / CHAT &amp; MEDIA</div><h3>Useful everyday extras</h3><p>Chat translation, compatible story saving and one Downloads area for queue, history, cache and network settings.</p></article>
+        <article class="card"><div class="no">02 / CHAT &amp; MEDIA</div><h3>Useful everyday extras</h3><p>Chat translation, compatible story saving, link sanitization and media-download controls. Automatic video downloading and posting back into chats are being refined; support varies by platform.</p></article>
         <article class="card"><div class="no">03 / CONNECTIVITY</div><h3>Strict proxy control</h3><p>Locally managed SOCKS5/MTProto tools and a native Telegram-socket strict proxy guard. Not whole-device leak protection.</p></article>
       </div>
     </section>
@@ -127,7 +127,7 @@
       <div class="eyebrow">03 / Practical privacy, clear limits</div>
       <h2 id="privacy-title">Control without the mystique.</h2>
       <div class="notes">
-        <div class="note"><strong>Internal beta, not a store release</strong><p>A FOSS ARM64 candidate passed build and device smoke tests. Public release signing and distribution checks are still in progress.</p></div>
+        <div class="note"><strong>Public beta, active development</strong><p>Publisher-signed Android builds are prepared for Uptodown. New versions are tested before release; beta functionality can vary between builds.</p></div>
         <div class="note"><strong>Know what a proxy does</strong><p>The strict guard was tested for Telegram native sockets, but cannot prove whole-app or whole-device anonymity. Proxies do not make your Telegram account anonymous to Telegram.</p></div>
         <div class="note"><strong>Honest feature boundaries</strong><p>Client-side appearance and chat extras do not unlock paid server-side Premium entitlements. DoQ/DoH3 and tracker controls are not active protections in the beta.</p></div>
         <div class="note"><strong>SMS/RCS is on hold</strong><p>SMS/MMS companion and RCS handoff research is excluded from the current APK. Third-party full RCS support is not promised.</p></div>
@@ -138,22 +138,23 @@
       <div class="eyebrow">04 / Development roadmap</div>
       <h2 id="roadmap-title">Real progress.<br>Room to refine.</h2>
       <div class="roadmap">
-        <article class="phase"><span>VERIFIED / INTERNAL</span><h3>Beta 3.2 smoke tests</h3><p>FOSS ARM64 build completed; internal install and five device smoke tests passed.</p></article>
-        <article class="phase"><span>ACTIVE / REFINEMENT</span><h3>Customization &amp; downloads</h3><p>Keep tested proxy behavior intact while improving chat tools, media downloads and the settings experience.</p></article>
-        <article class="phase"><span>NEXT / RELEASE PREP</span><h3>Signing &amp; wider QA</h3><p>Finish protected release signing, validate upgrade paths and review source/distribution obligations before a public APK.</p></article>
+        <article class="phase"><span>VERIFIED / INTERNAL</span><h3>Device-tested foundation</h3><p>Earlier FOSS ARM64 builds passed install and smoke tests on real devices.</p></article>
+        <article class="phase"><span>ACTIVE / REFINEMENT</span><h3>Media &amp; link tools</h3><p>Improve platform-specific link cleanup, automatic downloads, chat delivery and settings reliability.</p></article>
+        <article class="phase"><span>NEXT / QUALITY</span><h3>Regression fixes &amp; QA</h3><p>Validate the signed distribution build, upgrade paths and fixes for download-menu crashes, Shorts and chat delivery before the next update.</p></article>
       </div>
     </section>
 
     <section id="download" aria-labelledby="download-title">
       <div class="eyebrow">05 / Download status</div>
       <div class="release">
-        <div><h2 id="download-title">Beta 3.2 is being tested.</h2><p>A working FOSS ARM64 build passed internal smoke tests. A public download will be announced only after release signing, package identity and broader QA are validated.</p></div>
-        <span class="status">INTERNAL BETA · NO PUBLIC APK</span>
+        <div><h2 id="download-title">Get Ultgram.</h2><p>Look for Ultgram by Yooshastan Studios in the Uptodown Android catalog. The direct listing link is awaiting verification. Updates to media downloads are in progress; not all supported platforms work reliably in every beta.</p></div>
+        <span class="status">PUBLIC BETA</span>
       </div>
-      <p class="fine">Ultgram is an independent, unofficial client project and is not affiliated with Telegram or Mercurygram. Telegram and related marks belong to their respective owners. Existing Telegram sponsored content may still appear. This page does not advertise an available public release.</p>
+      <div class="hero-actions"><a class="btn primary" href="https://en.uptodown.com/android">Browse Uptodown ↗</a><a class="btn secondary" href="https://github.com/yooshastan/yooshastan-ultmessenger">Project source ↗</a></div>
+      <p class="fine">Ultgram is an independent, unofficial client project and is not affiliated with Telegram or Mercurygram. Telegram and related marks belong to their respective owners. Existing Telegram sponsored content may still appear.</p>
     </section>
   </main>
-  <footer><span>© 2026 Yooshastan Studios · Independent Android apps</span><span><a href="/">Studio home</a> · <a href="../wonhee-proxy/">Wonhee Proxy</a> · <a href="../moka/">Moka Music Player</a> · <a href="../audio-path-inspector/">Audio Path Inspector</a></span></footer>
+  <footer><span>© 2026 Yooshastan Studios · Independent Android apps</span><span><a href="/">Studio home</a> · <a href="../wonhee-proxy/">Wonhee VPN</a> · <a href="../moka/">Moka Music Player</a> · <a href="../audio-path-inspector/">Audio Path Inspector</a></span></footer>
 </div>
 </body>
 </html>
