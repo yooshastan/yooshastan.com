@@ -40,23 +40,23 @@
   <main>
     <div class="hero">
       <div>
-        <div class="eyebrow">Yooshastan Studios / Android / Coming soon</div>
+        <div class="eyebrow">Yooshastan Studios / Android / 0.35.0 development preview</div>
         <h1>More tunnels.<br><em>More control.</em></h1>
         <p class="lead">Wonhee VPN (formerly Wonhee Proxy) is an upcoming Android VPN client built around your own WireGuard profiles. Choose how apps connect, keep private services within reach and manage DNS and filtering in one place. No subscription service or hosted VPN network is being announced.</p>
         <div class="pills"><span>Bring your own WireGuard profiles</span><span>Multiple tunnels</span><span>Per-app routing</span><span>Encrypted DNS</span></div>
         <div class="actions"><a class="btn primary" href="#tested">See what's working ↗</a><a class="btn secondary" href="#status">Release status ↓</a></div>
       </div>
-      <div class="hero-art" role="img" aria-label="Abstract connected violet and cyan network pathways with a luminous glass studio mark"><div class="art-label">WONHEE VPN / COMING SOON</div><div class="art-bottom"><span>ROUTES / TUNNELS / CONTROL</span><span>YS · 004</span></div></div>
+      <div class="hero-art" role="img" aria-label="Abstract connected violet and cyan network pathways with a luminous glass studio mark"><div class="art-label">WONHEE VPN / TESTED PREVIEW</div><div class="art-bottom"><span>ROUTES / TUNNELS / CONTROL</span><span>YS · 004</span></div></div>
     </div>
 
     <section id="tested" aria-labelledby="tested-title">
       <div class="eyebrow">01 / What has been tested</div>
       <h2 id="tested-title">A working foundation,<br>built on real devices.</h2>
-      <p class="intro">Development tests have demonstrated two separate internet exit peer connections alongside an optional home-network peer. More recent app-routing builds are testing traffic isolation and connectivity recovery. These results are not independent leak-proof certification.</p>
+      <p class="intro">The November 30, 2026 development preview (0.35.0) passed 17 owner-reported device acceptance checks covering the redesigned interface, saved configurations, three-tunnel authentication, Navidrome access and persistent Android lockdown. Standard Mode operates without root; Enhanced Mode adds optional root firewall controls. These results are not independent leak-proof certification.</p>
       <div class="grid">
-        <article class="panel"><div class="num">TESTED / 01</div><h3>Multiple independent tunnels</h3><p>Development builds have exercised separate internet exit profiles and optional private-network connections. Availability and root requirements depend on the mode.</p></article>
-        <article class="panel"><div class="num">TESTED / 02</div><h3>Split network routes</h3><p>Choose a default internet exit, assign apps to other exits, and reach private services separately. App-category and protocol-based routing controls are part of the evolving design.</p></article>
-        <article class="panel"><div class="num">TESTED / 03</div><h3>Diagnostics and control</h3><p>Connection state, handshake and traffic counters support troubleshooting. Import, selection and manual connection controls continue to be refined.</p></article>
+        <article class="panel"><div class="num">TESTED / 01</div><h3>Multiple independent tunnels</h3><p>Development builds have exercised separate internet exit profiles and optional private-network connections. Standard Mode uses Android's VPN service without requiring root. Enhanced firewall controls are optional.</p></article>
+        <article class="panel"><div class="num">TESTED / 02</div><h3>Split network routes</h3><p>Choose a default internet exit, assign apps to other exits, and reach private services separately. App-category and protocol-based routing controls let users select their preferred paths.</p></article>
+        <article class="panel"><div class="num">TESTED / 03</div><h3>Diagnostics and control</h3><p>Connection state, handshake and traffic counters support troubleshooting. The redesigned dashboard displays live tunnel authentication, traffic counters and connection state; soft light and midnight lavender appearances are available.</p></article>
       </div>
       <div class="status-strip"><div><strong>Connection is not the same as protection.</strong><p>Passing handshakes and route checks does not verify DNS privacy, ad/tracker blocking, full-device routing or a working kill switch.</p></div><span class="tag">TEST BUILDS ONLY</span></div>
     </section>
@@ -64,23 +64,29 @@
     <section id="roadmap" aria-labelledby="roadmap-title">
       <div class="eyebrow">02 / The connection formula</div>
       <h2 id="roadmap-title">Build the connection.<br>Then strengthen it.</h2>
-      <p class="intro">The planned interface organizes advanced controls by what they do—profiles, routing, DNS, blocking and firewall protection—without assuming every user has a special “home” VPN.</p>
+      <p class="intro">The redesigned interface organizes advanced controls by what they do—profiles, routing, DNS, blocking and firewall protection—without assuming every user has a special “home” VPN.</p>
       <div class="flow" aria-label="Proposed connection configuration stages"><div class="flow-item"><strong>01 · Profiles</strong><span>Choose and manage tunnel connections</span></div><div class="flow-item"><strong>02 · Routing</strong><span>Choose which traffic goes where</span></div><div class="flow-item"><strong>03 · DNS &amp; filtering</strong><span>Encrypted resolution and blocking controls</span></div><div class="flow-item"><strong>04 · Protection</strong><span>Firewall, kill switch and verification</span></div></div>
       <div class="grid" style="margin-top:22px">
-        <article class="panel planned"><div class="num">IN PROGRESS / DNS</div><h3>DNS that can be audited</h3><p>Encrypted DNS development tests include DNS over TLS (DoT) and DNS over QUIC (DoQ). Provider compatibility, strict fallback prevention and leak audits remain in progress.</p></article>
+        <article class="panel planned"><div class="num">IN PROGRESS / DNS</div><h3>DNS that can be audited</h3><p>Encrypted DNS development tests include DNS over TLS (DoT), DNS over QUIC (DoQ) and DNS over HTTP/3 (DoH3). Provider compatibility, strict fallback prevention and leak audits remain in progress.</p></article>
         <article class="panel planned"><div class="num">IN TESTING / FILTERING</div><h3>Block with visibility</h3><p>Hosts-based filtering, configurable lists and blocked-request counters are being exercised in development builds. No verified protection percentage is claimed.</p></article>
-        <article class="panel planned"><div class="num">IN TESTING / SAFETY &amp; UI</div><h3>Confidence at a glance</h3><p>Fail-closed routing, tunnel failure isolation, safe shutdown and connectivity recovery are being refined. Wi-Fi validation during an exit failure is a current testing focus.</p></article>
+        <article class="panel planned"><div class="num">TESTED PREVIEW / SAFETY &amp; UI</div><h3>Confidence at a glance</h3><p>Persistent startup, safe refusal without Android lockdown, ordinary connection and disconnection passed targeted owner tests. Independent leak and long-duration reliability qualification are still pending.</p></article>
       </div>
     </section>
 
     <section aria-labelledby="limits-title">
       <div class="eyebrow">03 / Privacy boundaries</div>
       <h2 id="limits-title">Honest about what's unfinished.</h2>
-      <div class="notice"><strong>Experimental software, not a verified privacy shield.</strong><p>Root-assisted multiple tunnels and route selection are under test. DNS leaks, IPv6 fallback, firewall enforcement, reboot recovery and no-direct-fallback behavior require independent audits before any security guarantees. Some features require root and are not available through Android's ordinary single-VPN mode.</p></div>
+      <div class="notice"><strong>Experimental software, not a verified privacy shield.</strong><p>Rootless multi-tunnel Standard Mode is device-tested; optional Enhanced Mode requires root. DNS leaks, IPv6 fallback, firewall enforcement, reboot recovery and no-direct-fallback behavior require independent audits before any security guarantees. Samsung rootless compatibility, independent egress verification and broader device coverage remain release gates.</p></div>
     </section>
 
+    <section id="ys-core" aria-labelledby="core-title">
+      <div class="eyebrow">04 / Shared infrastructure research</div>
+      <h2 id="core-title">A VPN that can be independently observed.</h2>
+      <p class="intro">The next integration preview pairs Wonhee 0.35.1 with <a href="../ys-core/">YS Core 0.7.0</a>, an optional local system diagnostics component. The goal is to corroborate ownership and activity of real Exit A, Exit B and Home transport sockets using authenticated, read-only kernel observation.</p>
+      <div class="grid"><article class="panel"><div class="num">STANDALONE FIRST</div><h3>No root requirement</h3><p>Standard Mode will remain fully independent of YS Core. Optional diagnostics must never control routing or interrupt a healthy VPN.</p></article><article class="panel planned"><div class="num">IN DEVELOPMENT</div><h3>Independent evidence</h3><p>Socket ownership and activity are distinct from route correctness and external egress. Live authenticated attribution and independent egress tests are not yet established.</p></article><article class="panel planned"><div class="num">DESIGN PRINCIPLE</div><h3>Privacy without surveillance</h3><p>Local, opt-in diagnostics; no browsing histories, packet payloads or VPN credentials collected for analytics. No mandatory telemetry or sale of personal metadata is planned.</p></article></div>
+    </section>
     <section id="status" aria-labelledby="status-title">
-      <div class="release"><div><div class="eyebrow">04 / Distribution</div><h2 id="status-title">Wonhee VPN is coming.</h2><p>Wonhee VPN is in active development. Public beta availability will be announced after connection reliability, recovery and privacy testing. There is no confirmed release date or public store download yet.</p></div><span class="tag">NO PUBLIC RELEASE</span></div>
+      <div class="release"><div><div class="eyebrow">05 / Distribution</div><h2 id="status-title">Wonhee VPN is coming.</h2><p>Wonhee VPN is in active development. Public beta availability will be announced after connection reliability, recovery and privacy testing. There is no confirmed release date or public store download yet.</p></div><span class="tag">NO PUBLIC RELEASE</span></div>
     </section>
   </main>
   <footer><span>© 2026 Yooshastan Studios · Independent Android apps</span><span><a href="/">Studio home</a> · <a href="../ultgram/">Ultgram</a> · <a href="../moka/">Moka Music Player</a> · <a href="../audio-path-inspector/">Audio Path Inspector</a></span></footer>
